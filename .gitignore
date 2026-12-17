@@ -26,3 +26,12 @@ Thumbs.db
 
 # Local editor settings
 .vscode/
+# Nested duplicate repository
+/Voice-of-Store-Engine/
+
+# Local evaluation outputs
+/R5_Voice_of_Store_Engine/score.json
+/R5_Voice_of_Store_Engine/baseline_score.json
+/R5_Voice_of_Store_Engine/improved_score.json
+/R5_Voice_of_Store_Engine/FULL_CODE/classifier/validation_predictions.csv
+/R5_Voice_of_Store_Engine/FULL_CODE/classifier/OPTIMIZATION_RESULTS.json
