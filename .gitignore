@@ -1,10 +1,40 @@
+﻿# Original hackathon dataset (keep local)
 data/
-models/
-.env
-.venv/
-node_modules/
+
+# Python
 __pycache__/
-*.pyc
+*.py[cod]
+.venv/
+venv/
+.env
+.env.*
+!.env.example
+
+# Node / React
+node_modules/
+dist/
+.vite/
+
+# Build and cache files
+.pytest_cache/
+.mypy_cache/
+.coverage
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Local editor settings
+.vscode/
+# Nested duplicate repository
+/Voice-of-Store-Engine/
+
+# Local evaluation outputs
+/R5_Voice_of_Store_Engine/score.json
+/R5_Voice_of_Store_Engine/baseline_score.json
+/R5_Voice_of_Store_Engine/improved_score.json
+/R5_Voice_of_Store_Engine/FULL_CODE/classifier/validation_predictions.csv
+/R5_Voice_of_Store_Engine/FULL_CODE/classifier/OPTIMIZATION_RESULTS.json
 *.zip
 rerun_check.csv
 score.json

@@ -1,12 +1,65 @@
-# R5 Voice-of-Store Engine
+# Voice of Store Engine
 
-## Setup
+An AI-powered retail intelligence platform that transforms customer and employee feedback into actionable store-level insights.
 
-Requires Python 3.9+ with `pandas`, `numpy`, and `scikit-learn` available.
+## Problem Statement
 
-Place the challenge data in `data/`. The pack README is retained as `PACK_README.md`.
+**R5 – Turning Store Chatter Into Action: The Voice-of-Store Engine**
 
-## Run
+Developed for ZENITH'26.
+
+## Project Overview
+
+The platform is designed to process feedback from multiple channels, identify recurring issues, classify feedback, detect emerging store-level incidents, and help retail teams take informed action.
+
+## Core Modules
+
+- **Dashboard:** Overview, feedback exploration, regional intelligence, emerging issues and department action centre.
+- **Backend:** FastAPI-based data APIs and integration.
+- **Classifier:** Feedback issue classification, severity prediction and actionability prediction.
+- **Emerging Issue Detector:** Detection of unusual store-level issue patterns.
+
+## Technology Stack
+
+- React
+- Vite
+- Tailwind CSS
+- Python
+- FastAPI
+- Pandas
+- SQLite
+
+## Project Structure
+
+```text
+VOICE-OF-STORE/
+├── FULL_CODE/
+│   ├── backend/
+│   ├── classifier/
+│   ├── dashboard/
+│   └── detector/
+├── submission/
+├── .gitignore
+└── README.md
+```
+
+## Team Contributions
+
+- Dashboard, UI/UX and integration
+- Classifier development
+- Emerging issue detection
+
+## Dataset
+
+The original hackathon dataset is maintained separately and is not included in this public repository.
+
+## Project Status
+
+Under development for ZENITH'26.
+
+## R5 Submission Setup
+
+Requires Python 3.9+ with `pandas`, `numpy`, and `scikit-learn` available. Place the original challenge data under `data/`.
 
 Generate the complete submission:
 
@@ -14,38 +67,22 @@ Generate the complete submission:
 python baseline/baseline.py
 ```
 
-This writes:
-
-- `submission/R5_predictions.csv`
-- `submission/R5_emerging_flags.csv`
-- `submission/detector_cmd.txt`
-
-Create weekly regional briefs:
+Generate the regional briefs:
 
 ```powershell
 python FULL_CODE/regional_briefs.py
 ```
 
-## Evaluate
+Run the official scorer:
 
 ```powershell
 python FULL_CODE/evaluate.py --submission submission/R5_predictions.csv --truth data/feedback_labels_train.csv --feedback data/feedback.csv --stores data/store_master.csv --out score.json
 ```
 
-`FULL_CODE/evaluate.py` is a copy of the official scorer in this workspace.
-
-## Causal detector rerun
+Run the causal detector rerun:
 
 ```powershell
-python baseline/baseline.py --feedback data/feedback.csv --as-of 2026-05-04 --out rerun_check.csv
+python FULL_CODE/baseline.py --feedback data/feedback.csv --as-of 2026-05-04 --out rerun_check.csv
 ```
 
-The rerun cuts feedback strictly at the Sunday's end for the requested week. It does not inspect later records.
-
-## Routing and escalation
-
-Issue owners and severity floors come from `data/issue_taxonomy.csv`. Escalate immediately for `critical` or `high` severity findings, especially safety, hygiene, allergens, staff misconduct, and actual harm. For `medium` findings, route to the owning function for review during the weekly operating cycle. `low` findings remain in the trend brief unless repeated or linked to an emerging-store flag.
-
-## Outputs
-
-Regional one-page briefs are generated in `submission/regional_briefs/`. Prediction and emerging-issue outputs are retained in git.
+Submission outputs are written to `submission/`, including predictions, emerging flags, detector command, and regional briefs.
