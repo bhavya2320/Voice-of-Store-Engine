@@ -3,7 +3,7 @@ import pandas as pd
 from pathlib import Path
 
 # Find the main project folder
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 
 # Load the feedback dataset
 feedback_path = ROOT / "data" / "feedback.csv"
@@ -40,7 +40,7 @@ print("\nFeedback by week:")
 print(df.groupby("week").size())
 
 # 8. Save a copy with week information
-output_path = ROOT / "FULL_CODE" / "feedback_explored.csv"
+output_path = Path(__file__).resolve().parent / "feedback_explored.csv"
 df.to_csv(output_path, index=False)
 
 print("\nExploration completed!")

@@ -2,7 +2,7 @@
 import pandas as pd
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 
 feedback = pd.read_csv(ROOT / "data" / "feedback.csv")
 stores = pd.read_csv(ROOT / "data" / "store_master.csv")
@@ -42,7 +42,7 @@ print(feedback["store_id"].isna().sum())
 
 # Save results
 result.to_csv(
-    ROOT / "FULL_CODE" / "store_analysis.csv",
+    Path(__file__).resolve().parent / "store_analysis.csv",
     index=False
 )
 

@@ -2,10 +2,10 @@
 import pandas as pd
 from pathlib import Path
 
-ROOT = Path(__file__).resolve().parent.parent
+ROOT = Path(__file__).resolve().parents[2]
 
 # Load data
-feedback = pd.read_csv(ROOT / "Full_Code" / "feedback_explored.csv")
+feedback = pd.read_csv(Path(__file__).resolve().parent / "feedback_explored.csv")
 stores = pd.read_csv(ROOT / "data" / "store_master.csv")
 calendar = pd.read_csv(ROOT / "data" / "week_calendar.csv")
 
@@ -81,7 +81,7 @@ all_combinations["rate_change"] = (
 )
 
 # Save
-output = ROOT / "Full_Code" / "weekly_trends.csv"
+output = Path(__file__).resolve().parent / "weekly_trends.csv"
 all_combinations.to_csv(output, index=False)
 
 print("\nCOMPLETE WEEKLY ANALYSIS FINISHED!")
