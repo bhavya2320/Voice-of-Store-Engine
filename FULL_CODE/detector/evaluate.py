@@ -43,7 +43,7 @@ ISSUE_TYPES = [f"IT{i:02d}" for i in range(1, 31)] + ["NI01", "NI02", "NI03"]
 PRED_COLS = ["feedback_id", "issue_type_id", "severity", "actionable"]
 FLAG_COLS = ["as_of_week_start", "store_id", "issue_type_id", "confidence", "evidence_feedback_ids"]
 EVIDENCE_MIN = 2                  # a flag counts only if it cites >= 2 valid evidence feedback_ids (see check_evidence)
-HERE = Path(__file__).resolve().parent
+HERE = Path(__file__).resolve().parents[2]
 MISSING = "__MISSING__"
 
 

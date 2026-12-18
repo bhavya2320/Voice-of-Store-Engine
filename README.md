@@ -70,19 +70,19 @@ python baseline/baseline.py
 Generate the regional briefs:
 
 ```powershell
-python FULL_CODE/regional_briefs.py
+python FULL_CODE/detector/regional_briefs.py
 ```
 
 Run the official scorer:
 
 ```powershell
-python FULL_CODE/evaluate.py --submission submission/R5_predictions.csv --truth data/feedback_labels_train.csv --feedback data/feedback.csv --stores data/store_master.csv --out score.json
+python FULL_CODE/detector/evaluate.py --submission submission/R5_predictions.csv --truth data/feedback_labels_train.csv --feedback data/feedback.csv --stores data/store_master.csv --out score.json
 ```
 
 Run the causal detector rerun:
 
 ```powershell
-python FULL_CODE/baseline.py --feedback data/feedback.csv --as-of 2026-05-04 --out rerun_check.csv
+python FULL_CODE/detector/baseline.py --feedback data/feedback.csv --as-of 2026-05-04 --out rerun_check.csv
 ```
 
 Submission outputs are written to `submission/`, including predictions, emerging flags, detector command, and regional briefs.

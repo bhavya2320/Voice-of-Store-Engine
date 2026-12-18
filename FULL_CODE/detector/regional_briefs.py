@@ -2,7 +2,7 @@ from pathlib import Path
 
 import pandas as pd
 
-ROOT = Path(__file__).resolve().parents[1]
+ROOT = Path(__file__).resolve().parents[2]
 
 feedback = pd.read_csv(ROOT / "data" / "feedback.csv", dtype={"store_id": str})
 stores = pd.read_csv(ROOT / "data" / "store_master.csv", dtype={"store_id": str})
