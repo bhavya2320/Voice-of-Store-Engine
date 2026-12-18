@@ -1,0 +1,61 @@
+store_id,feedback_count,store_name,city,state,region,format,size_sqft,avg_weekly_footfall,opened_date,feedback_per_1000_visitors
+ST-FNN4E,163,Saffron Express Mylapore,Chennai,Tamil Nadu,South,Saffron Express,3100,4000,2010-10-20,1.5673076923076923
+ST-JGAH4,170,Saffron Express Baner,Pune,Maharashtra,West,Saffron Express,2600,4300,2012-07-18,1.520572450805009
+ST-VQDPW,147,Saffron Express Nehru Nagar,Bhilai,Chhattisgarh,Central,Saffron Express,4300,3900,2012-10-17,1.4497041420118344
+ST-ATCXB,107,Saffron Express Fairlands,Salem,Tamil Nadu,South,Saffron Express,2700,2900,2019-02-25,1.419098143236074
+ST-EVSEI,149,Saffron Express Vashi,Navi Mumbai,Maharashtra,West,Saffron Express,2800,4050,2022-05-09,1.4150047483380817
+ST-JF6RC,144,Saffron Express Napier Town,Jabalpur,Madhya Pradesh,Central,Saffron Express,3000,3950,2024-03-30,1.4021421616358325
+ST-DT45C,154,Saffron Express Shibpur,Howrah,West Bengal,East,Saffron Express,4900,4250,2022-01-29,1.3936651583710407
+ST-1WYQW,177,Saffron Express Sevoke Road,Siliguri,West Bengal,East,Saffron Express,5500,4900,2021-06-29,1.3893249607535323
+ST-3QYG8,158,Saffron Express Sector 18,Noida,Uttar Pradesh,North,Saffron Express,4300,4500,2014-02-15,1.3504273504273505
+ST-M4Z0X,159,Saffron Express Thillai Nagar,Tiruchirappalli,Tamil Nadu,South,Saffron Express,3700,4550,2011-08-14,1.3440405748098057
+ST-4O23E,148,Saffron Express T. Nagar,Chennai,Tamil Nadu,South,Saffron Express,4900,4300,2016-12-17,1.3237924865831843
+ST-EKO62,162,Saffron Express Dadar,Mumbai,Maharashtra,West,Saffron Express,4200,4800,2013-10-15,1.2980769230769231
+ST-DU79L,148,Saffron Express Boring Road,Patna,Bihar,East,Saffron Express,3400,4400,2012-10-22,1.2937062937062938
+ST-RRI9Q,150,Saffron Express Telibandha,Raipur,Chhattisgarh,Central,Saffron Express,4100,4550,2023-12-27,1.267962806424345
+ST-FAZ5R,178,Saffron Express Bhawarkuan,Indore,Madhya Pradesh,Central,Saffron Express,5100,5400,2017-10-09,1.2678062678062678
+ST-KXEU6,498,Saffron Market RS Puram,Coimbatore,Tamil Nadu,South,Saffron Market,22700,15250,2015-02-21,1.2559899117276168
+ST-5S4XI,183,Saffron Express Vaishali Nagar,Jaipur,Rajasthan,North,Saffron Express,5100,5700,2009-08-13,1.2348178137651822
+ST-01XF3,410,Saffron Market Dharampeth,Nagpur,Maharashtra,West,Saffron Market,13800,12900,2013-06-25,1.2224209898628504
+ST-WBHS8,338,Saffron Market Rajpur Road,Dehradun,Uttarakhand,North,Saffron Market,14600,10900,2019-12-13,1.1926605504587156
+ST-63B8A,157,Saffron Express Lalpur,Ranchi,Jharkhand,East,Saffron Express,5300,5150,2017-03-19,1.1725168035847646
+ST-D69EG,441,Saffron Market Kankarbagh,Patna,Bihar,East,Saffron Market,22500,14550,2024-09-28,1.1657414750198254
+ST-0PMPC,152,Saffron Express Sector 35,Chandigarh,Chandigarh,North,Saffron Express,4700,5050,2020-10-16,1.1576542269611576
+ST-T4786,378,Saffron Market Edappally,Kochi,Kerala,South,Saffron Market,14700,12600,2022-04-17,1.153846153846154
+ST-FX7C5,137,Saffron Express Mayur Vihar,Delhi,Delhi,North,Saffron Express,5000,4600,2021-04-16,1.145484949832776
+ST-ZX6E5,358,Saffron Market Shankar Nagar,Raipur,Chhattisgarh,Central,Saffron Market,16400,12100,2023-02-16,1.1379529561347743
+ST-IBZUA,391,Saffron Market College Road,Nashik,Maharashtra,West,Saffron Market,16600,13500,2009-06-25,1.1139601139601139
+ST-M3B5V,131,Saffron Express Freeganj,Ujjain,Madhya Pradesh,Central,Saffron Express,4300,4550,2021-01-13,1.1073541842772612
+ST-L4ISR,430,Saffron Market Dwarka,Delhi,Delhi,North,Saffron Market,20800,15050,2024-10-24,1.098901098901099
+ST-ZLR7H,344,Saffron Market City Centre,Gwalior,Madhya Pradesh,Central,Saffron Market,12800,12200,2018-06-29,1.0844892812105926
+ST-FG0F3,336,Saffron Market Lajpat Nagar,Delhi,Delhi,North,Saffron Market,12200,12250,2015-03-11,1.0549450549450547
+ST-IL9V9,343,Saffron Market Viman Nagar,Pune,Maharashtra,West,Saffron Market,14500,12700,2011-07-18,1.0387643852210782
+ST-LZWVE,346,Saffron Market Arera Colony,Bhopal,Madhya Pradesh,Central,Saffron Market,12400,12850,2018-08-15,1.0356180784196347
+ST-0C5WT,425,Saffron Market KK Nagar,Madurai,Tamil Nadu,South,Saffron Market,23100,15850,2012-06-01,1.031303081776268
+ST-C6EO2,331,Saffron Market Jayanagar,Bengaluru,Karnataka,South,Saffron Market,14000,12350,2021-03-05,1.0308315166614763
+ST-NL50I,498,Saffron Market Palasia,Indore,Madhya Pradesh,Central,Saffron Market,23900,18600,2009-02-18,1.0297766749379653
+ST-QUO09,321,Saffron Market Adyar,Chennai,Tamil Nadu,South,Saffron Market,18300,12350,2021-06-18,0.999688570538773
+ST-SGF38,409,Saffron Market Adajan,Surat,Gujarat,West,Saffron Market,21500,16000,2010-07-16,0.983173076923077
+ST-UGHH4,441,Saffron Market Borivali,Mumbai,Maharashtra,West,Saffron Market,20500,17400,2017-09-27,0.9748010610079576
+ST-001JY,390,Saffron Market Gariahat,Kolkata,West Bengal,East,Saffron Market,22000,15450,2012-08-09,0.970873786407767
+ST-BIOWF,327,Saffron Market Saheed Nagar,Bhubaneswar,Odisha,East,Saffron Market,16500,13150,2016-07-26,0.9564200058496637
+ST-ALA1P,307,Saffron Market Sarabha Nagar,Ludhiana,Punjab,North,Saffron Market,16800,12450,2020-08-02,0.9484090206981773
+ST-LRM7C,371,Saffron Market Swaroop Nagar,Kanpur,Uttar Pradesh,North,Saffron Market,23200,15150,2012-02-07,0.9418634171109418
+ST-ZBQIK,353,Saffron Market Malviya Nagar,Jaipur,Rajasthan,North,Saffron Market,19500,14500,2011-01-15,0.9363395225464192
+ST-DK8JZ,429,Saffron Market Velachery,Chennai,Tamil Nadu,South,Saffron Market,22600,17800,2021-09-29,0.9269662921348315
+ST-RQ90E,478,Saffron Market Powai,Mumbai,Maharashtra,West,Saffron Market,22200,20050,2010-04-14,0.9169384231728371
+ST-NH03L,1243,Saffron Hyper Whitefield,Bengaluru,Karnataka,South,Saffron Hyper,84600,53300,2019-03-01,0.896954827536441
+ST-J3CVQ,1223,Saffron Hyper Rohini,Delhi,Delhi,North,Saffron Hyper,78700,52450,2022-01-15,0.896824814841974
+ST-R5E01,773,Saffron Hyper Gomti Nagar,Lucknow,Uttar Pradesh,North,Saffron Hyper,49900,33300,2023-01-18,0.8928158928158929
+ST-BWWKH,1154,Saffron Hyper Ghodbunder Road,Thane,Maharashtra,West,Saffron Hyper,65400,50550,2022-09-02,0.8780339344137564
+ST-LRQT8,1068,Saffron Hyper Satellite,Ahmedabad,Gujarat,West,Saffron Hyper,63000,46800,2013-11-16,0.8777120315581854
+ST-B1HRP,1019,Saffron Hyper Vijay Nagar,Indore,Madhya Pradesh,Central,Saffron Hyper,58000,45000,2018-06-07,0.870940170940171
+ST-XAHPU,960,Saffron Hyper MP Nagar,Bhopal,Madhya Pradesh,Central,Saffron Hyper,63400,42800,2023-04-09,0.8626887131560029
+ST-5DTIW,408,Saffron Market GS Road,Guwahati,Assam,East,Saffron Market,22700,18250,2024-02-03,0.8598524762908324
+ST-NPYQ5,1178,Saffron Hyper Sohna Road,Gurugram,Haryana,North,Saffron Hyper,72400,53150,2010-03-14,0.852449526014907
+ST-H0PEI,1160,Saffron Hyper Behala,Kolkata,West Bengal,East,Saffron Hyper,67200,52600,2020-05-28,0.8482012284293653
+ST-JSCIU,1078,Saffron Hyper Anna Nagar,Chennai,Tamil Nadu,South,Saffron Hyper,81400,48900,2024-04-06,0.8478842221173509
+ST-YH5K1,1312,Saffron Hyper Andheri West,Mumbai,Maharashtra,West,Saffron Hyper,84100,60700,2010-10-27,0.831326828031935
+ST-NWRDO,1339,Saffron Hyper Kothrud,Pune,Maharashtra,West,Saffron Hyper,74100,62500,2016-04-10,0.824
+ST-BLYKN,924,Saffron Hyper Kukatpally,Hyderabad,Telangana,South,Saffron Hyper,66600,43300,2013-07-05,0.8207496891099662
+ST-C1BTY,1164,Saffron Hyper Gandhipuram,Coimbatore,Tamil Nadu,South,Saffron Hyper,79200,54900,2013-06-19,0.8154686843211434

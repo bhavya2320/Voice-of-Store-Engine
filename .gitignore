@@ -1,0 +1,10 @@
+data/
+models/
+.env
+.venv/
+node_modules/
+__pycache__/
+*.pyc
+*.zip
+rerun_check.csv
+score.json
