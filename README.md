@@ -117,3 +117,5 @@ The rerun uses feedback only through the Sunday of the requested week.
 ## Project Status
 
 The dashboard, backend, classifier, detector, regional briefs, and submission outputs are implemented. Data and generated local artifacts follow the repository `.gitignore` rules.
+
+<!-- Documentation formatting update -->
